@@ -1,3 +1,6 @@
+**繁體中文** · [English](./README.en.md)
+
+---
 # LinkDeck
 
 > 讓你的 iPad 或 Android 平板化身跨平台副螢幕控制台，**單一面板同時直連控制 macOS 與 Windows**。  
