@@ -1,43 +1,38 @@
-**繁體中文** · [English](./README.en.md)
-
----
-
 # LinkDeck
 
-> 讓你的 iPad 或 Android 平板化身跨平台副螢幕控制台，**單一面板同時直連控制 macOS 與 Windows**。  
-> 🎁 **新安裝即享 7 天完整 LinkDeck Pro 全功能免費試用**（純區網離線運作 · 零雲端綁定 · 零追蹤）。
+> **把你的 iPad / 平板變成跨 macOS 與 Windows 的無線觸控控制台。**  
+> **Turn your iPad / tablet into a wireless cross-platform control deck for macOS & Windows.**
 
-## 📥 立即下載最新版本
-
-👉 **[前往下載最新版 LinkDeck（Releases）](https://github.com/linkdeck-app/linkdeck-releases/releases/latest)**
-
-- **macOS（Apple Silicon M1–M4）**：下載 `LinkDeck-x.x.x-arm64.dmg`
-- **Windows（64-bit）**：下載 `LinkDeck-Setup-x.x.x.exe`
+[🇹🇼 繁體中文](#-繁體中文) | [🇺🇸 English](#-english)
 
 ---
 
-## ✨ 主要特色
+## 🇹🇼 繁體中文
 
-- **7 天全功能免費試用 → 彈性保留免費版**：首次安裝自動享完整 7 天 Pro 體驗；到期後不強迫付費、保留既有面板設定並自動切換為 Free 基本版，隨時貼上授權序號即可恢復完整功能。
-- **macOS + Windows 單板混合同控**：同一個平板畫面可同時控制 Mac 與 PC，並即時同步效能監控、音樂播放器與多機狀態。
-- **4 款原創風格主題與專屬圖示**：莫蘭迪、復古遊戲機、輕鬆手帳、液態玻璃，支援每顆元件獨立三色切換與滿版圖示。
-- **豐富互動小工具**：電子時鐘、世界時鐘、天氣預報、系統音量、電腦效能監控（CPU / GPU / RAM / 硬碟 / 網速 / 電量）、音樂播放器、番茄鐘、計時器／碼錶、數字鍵盤、跨主機相片輪播、計算機。
-- **OBS Studio 直播控制**：錄影／串流切換、場景切換、單一來源項目（圖片／瀏覽器／音訊／擷取）開關與亮燈回饋。
-- **進階音訊與桌面自動化**：系統／麥克風靜音、輸出裝置切換、Windows 指定軟體聲音輸出路由、多步驟巨集、自訂快捷鍵 / F13–F24、安全剪貼簿打字、視窗控制、安全關機、macOS 捷徑與專注模式。
-- **平板免裝 App + 自動更新**：iPad Safari / Android Chrome 掃碼直連，「加入主畫面」即享全螢幕；桌面端支援開啟自動檢查更新。
+### 🍵 為什麼叫 LinkDeck？
+**「LinkDeck」唸起來是不是很像台語的「啉茶（lim-tê，喝茶）」？**
 
----
+沒錯！這款軟體正是作者和家人朋友去**台北貓空**泡茶聊天時構想出來的。台灣人最愛諧音梗，一邊喝茶一邊想著怎麼把 Mac、Windows 和 iPad 無縫串聯（Link）成一張好用的觸控面板（Deck）——「LinkDeck（啉茶）」這個名字就這樣誕生了！希望你在剪片、直播或日常工作時，也能像在貓空泡茶一樣輕鬆順手。
 
-## 🛠️ 測試版安裝說明（首次開啟提醒）
-
-目前為公開測試階段，尚未套用商業程式碼簽章憑證，首次開啟可能出現系統安全提醒：
-
-- **macOS**：打開 `.dmg` 將 **LinkDeck** 拖入「應用程式」。若首次點擊提示無法驗證開發者，請按取消後前往 **系統設定 → 隱私權與安全性**，拉到最下方點 **「強制打開」** 即可（或對 `LinkDeck.app` 按右鍵點「打開」）。
-- **Windows**：執行安裝檔時若跳出藍色 SmartScreen 提示，點擊 **「其他資訊 → 仍要執行」** 即可完成安裝。
-- **使用環境建議**：請於信任的個人／家用 Wi-Fi 區網環境使用。
+### ✨ 核心特色
+- **跨系統同時操控**：一台平板透過區網 Wi-Fi 同時控制 **macOS 與 Windows**，免雲端帳號、低延遲、保護區網隱私。
+- **原創質感主題與彈性排版**：內建 4 套原創主題風格、多段字體縮放、豐富向量圖示與 Emoji，支援多選批次編輯、分頁管理與按鈕資料夾。
+- **模組化軟體控制插件中心（PRO）**：依個人需求自由下載與更新專屬軟體控制插件，不綁定多餘功能、讓主程式保持輕量。
+- **多樣化桌面小工具**：整合時鐘、系統音量、電腦效能監控、音樂播放器、計時器、番茄鐘、天氣與計算機等日常工具。
+- **免費試用體驗**：新安裝即享 **7 天 LinkDeck Pro 完整試用**，期滿自動轉為 Free 基本版並完整保留既有面板設定。
 
 ---
 
-## 📮 問題回報與聯絡
+## 🇺🇸 English
 
-測試過程中有任何建議或問題，歡迎聯絡：`linkdeckapp@gmail.com`
+### 🍵 The Story Behind the Name "LinkDeck"
+In Taiwanese Hokkien, **"LinkDeck"** sounds just like **"Lim-tê" (啉茶)** — meaning **"to drink tea."**
+
+The idea for LinkDeck was born while the creator was sipping tea and chatting with family and friends up in **Maokong, Taipei**. Embracing Taiwan's love for wordplay, *"Link"* (connecting Mac, Windows, and iPad seamlessly) + *"Deck"* (a customizable touch control deck) became **LinkDeck** — designed to make video editing, live streaming, and daily workflows feel as relaxed and smooth as enjoying a cup of tea in Maokong.
+
+### ✨ Core Highlights
+- **Cross-Platform LAN Control**: Control both **macOS and Windows** simultaneously from a single tablet over local Wi-Fi—fast, private, and cloud-free.
+- **Original Themes & Flexible Layout**: 4 original visual themes, adjustable text scaling, rich vector icons & Emojis, plus batch editing, page management, and button folders.
+- **Modular Software Control Plugin Hub (Pro)**: Download and update dedicated software control plugins on demand while keeping the core app lightweight.
+- **Built-in Productivity Widgets**: Clock, system volume, hardware stats monitor, music player, timers, Pomodoro, weather, calculator, and more.
+- **Free Pro Trial**: Every new installation includes a **7-day full LinkDeck Pro trial**, gracefully transitioning to the Free tier afterward while preserving your layouts.
